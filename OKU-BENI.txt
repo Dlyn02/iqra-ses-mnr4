@@ -1,0 +1,2 @@
+Bu dal yalniz yedektir: 6 236 kaydin gur (Surum 15.6 icin hazirlanan) hali, sure 38-114.
+Kayitlar henuz denetlenmedi, App bu dali kullanmaz. Yayindaki kayitlar main dalindadir.
